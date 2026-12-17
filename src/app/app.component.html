@@ -1,0 +1,11 @@
+<div>
+  <label>igxDateTimeEditorディレクティブを設定したINPUT要素</label>
+  <igx-input-group>
+    <input type="text" igxInput [igxDateTimeEditor]="'yyyy/MM/dd'"
+      [(ngModel)]="date"/>
+  </igx-input-group>
+</div>
+<div>
+  <label>ngModelで双方向バインドされたdateの値</label>
+  <textarea style="width: 100%;height: 100px;">{{date}}</textarea>
+</div>
